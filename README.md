@@ -1,8 +1,8 @@
 # Apple Revenue Atlas
 
-An executive Power BI report that turns five years of Apple's public financials into one interactive view, built around a custom 3D globe instead of a standard map.
+An executive Power BI report that turns five years of Apple's public financials into one interactive view, built around a custom 3D globe instead of a standard map. The final build uses a dark navy executive theme with a dedicated filters rail and subtle motion.
 
-![Apple Revenue Atlas](assets/globe-dashboard.png)
+![Apple Revenue Atlas dashboard](assets/report-dark.png)
 
 ## Overview
 
@@ -19,11 +19,18 @@ All four slicers drive the same model, so the KPIs, trend, product mix, hub rank
 ## What the report includes
 
 - **Five KPI cards** - Revenue, Gross Profit, Gross Margin, Net Income, and Free Cash Flow, each with its own margin or context line.
+- **Dedicated filters rail** - a dark panel that groups the four native slicers and labels their scope, separate from the analysis area.
 - **Revenue and Net Profit trend** - a five-year comparison that keeps the full history visible while highlighting the selected year.
 - **Revenue mix by product** - iPhone, Services, Wearables/Home/Accessories, Mac, and iPad, with revenue, share, and a note on product-level totals.
 - **Top 5 global hubs** - country, hub city, region, revenue, and share, ranked with `RANKX` / `TOPN`.
 - **Executive insights** - text generated from the active filter context.
 - **3D revenue globe** - a custom visual with revenue bubbles, region coloring, left/right rotation, drag interaction, reset, and click-to-focus.
+
+## Design
+
+The page runs on a `#0B1220` navy canvas with translucent HTML/CSS cards, a glass-style header, and staggered entrance animations on the KPI cards, filter rail, and insight list. All card content is rendered from DAX measures, so the styling follows the filter context rather than sitting in static images.
+
+![Standalone 3D globe demo](assets/globe-dashboard.png)
 
 ## The technical challenge
 
@@ -54,7 +61,8 @@ apple-revenue-atlas/
 |-- data/
 |   `-- Apple_Financial_Analysis_2021-2025.xlsx
 |-- assets/
-|   `-- globe-dashboard.png
+|   |-- report-dark.png               # Final report screenshot
+|   `-- globe-dashboard.png           # Standalone globe demo screenshot
 `-- README.md
 ```
 
