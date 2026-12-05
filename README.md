@@ -4,6 +4,11 @@ An executive Power BI report that turns five years of Apple's public financials 
 
 ![Apple Revenue Atlas dashboard](assets/report-dark.png)
 
+<p align="center">
+  <a href="https://momahmoud02.github.io/apple/"><strong>▶ Open the live dashboard</strong></a><br />
+  <sub>Runs in the browser, no install. Reported financials with allocated country views, as noted below.</sub>
+</p>
+
 ## Overview
 
 | Item | Detail |
