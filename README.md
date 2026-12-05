@@ -4,11 +4,6 @@ An executive Power BI report that turns five years of Apple's public financials 
 
 ![Apple Revenue Atlas dashboard](assets/report-dark.png)
 
-<p align="center">
-  <a href="https://momahmoud02.github.io/apple/"><strong>▶ Open the live dashboard</strong></a><br />
-  <sub>Runs in the browser, no install. Reported financials with allocated country views, as noted below.</sub>
-</p>
-
 ## Overview
 
 | Item | Detail |
@@ -28,7 +23,7 @@ All four slicers drive the same model, so the KPIs, trend, product mix, hub rank
 - **Revenue and Net Profit trend** - a five-year comparison that keeps the full history visible while highlighting the selected year.
 - **Revenue mix by product** - iPhone, Services, Wearables/Home/Accessories, Mac, and iPad, with revenue, share, and a note on product-level totals.
 - **Top 5 global hubs** - country, hub city, region, revenue, and share, ranked with `RANKX` / `TOPN`.
-- **Executive insights** - insight lines that follow the active filter context.
+- **Executive insights** - text generated from the active filter context.
 - **3D revenue globe** - a custom visual with revenue bubbles, region coloring, left/right rotation, drag interaction, reset, and click-to-focus.
 
 ## Design
