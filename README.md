@@ -23,7 +23,7 @@ All four slicers drive the same model, so the KPIs, trend, product mix, hub rank
 - **Revenue and Net Profit trend** - a five-year comparison that keeps the full history visible while highlighting the selected year.
 - **Revenue mix by product** - iPhone, Services, Wearables/Home/Accessories, Mac, and iPad, with revenue, share, and a note on product-level totals.
 - **Top 5 global hubs** - country, hub city, region, revenue, and share, ranked with `RANKX` / `TOPN`.
-- **Executive insights** - text generated from the active filter context.
+- **Executive insights** - insight lines that follow the active filter context.
 - **3D revenue globe** - a custom visual with revenue bubbles, region coloring, left/right rotation, drag interaction, reset, and click-to-focus.
 
 ## Design
